@@ -1,4 +1,4 @@
-This is the Course page of the Classroom Demo application, written by Aman Pathak amanpathaj55@gmail.com 2021.
+This is the home page of the Classroom Demo application, written by Aman Pathak amanpathaj55@gmail.com 2021.
 ![](https://github.com/Nobitahyper/DBApps/blob/main/Images/home.vpd.png)
 
 Currently, this page is empty and only displays a welcome message.
